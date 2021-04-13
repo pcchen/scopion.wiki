@@ -6,4 +6,4 @@ Welcome to the Scopion cluster.
 
 ## Getting started and important information
 * Connect to the cluster.
-* [[Cluster-Specification]]. [[dd]](blah)
+* [[Spec|Cluster-Specification]] of the cluster.
