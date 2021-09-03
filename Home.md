@@ -3,6 +3,7 @@
 Welcome to the Scopion cluster.
 
 ## Latest News
+* 2021/09/03: cmake-3.21.2 is installed under `/usr/local`.
 
 ## Getting started and important information
 * [[Connect to the cluster|Cluster-Login]]
