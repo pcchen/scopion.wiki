@@ -150,11 +150,12 @@ We can also check whether the required software function properly.
 To link to MKL properly, we need to edit the configure.hpp file of armadillo
 
 Uncomment ```#define ARMA_BLAS_LONG_LONG```
-Uncomment ```#define ARMA_USE_CXX11```
-Comment out ```#define ARMA_USE_WRAPPER```
-Comment out ```#define ARMA_USE_FORTRAN_HIDDEN_ARGS```
 
-Find the lines that are required to be commented out.
+Uncomment ```#define ARMA_USE_CXX11```
+
+Comment out ```#define ARMA_USE_WRAPPER```
+
+Comment out ```#define ARMA_USE_FORTRAN_HIDDEN_ARGS```
 
 ### A simple program that diagonalize a matrix
 We define a matrix $\boldsymbol{A}$ as
