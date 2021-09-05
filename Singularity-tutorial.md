@@ -1,5 +1,3 @@
-# Singularity Tutorial
-
 **This document is produced by Yi-Ping Huang, who is a newbie in the container busniess. If you found mistakes or have suggestions, please send me an email. I will appreciate your help to make this document better:)**
 
 ## What is the concept of container in plain language?
