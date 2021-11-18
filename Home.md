@@ -57,6 +57,18 @@ NodeName=scopion301 Sockets=2 Gres=gpu:3 CoresPerSocket=22 ThreadsPerCore=2 Stat
 NodeName=scopion3[02-06] Sockets=2 CoresPerSocket=22 ThreadsPerCore=2 State=UNKNOWN
 ````
 
+Partition information
+````
+PartitionName=scopion0 Nodes=scopion0[01-08] Default=YES State=UP Oversubscribe=EXCLUSIVE
+PartitionName=scopion1 Nodes=scopion1[01-09] Default=YES State=UP Oversubscribe=EXCLUSIVE
+PartitionName=scopion2 Nodes=scopion2[01-06] Default=YES State=UP Oversubscribe=EXCLUSIVE
+PartitionName=scopion3 Nodes=scopion3[01-06] Default=YES State=UP Oversubscribe=EXCLUSIVE
+PartitionName=gpu0 Nodes=scopion0[01-08] Default=YES State=UP Oversubscribe=EXCLUSIVE
+PartitionName=gpu1 Nodes=scopion1[01-02,04] Default=YES State=UP Oversubscribe=EXCLUSIVE
+PartitionName=gpu2 Nodes=scopion2[01-06] Default=YES State=UP Oversubscribe=EXCLUSIVE
+PartitionName=gpu3 Nodes=scopion301 Default=YES State=UP Oversubscribe=EXCLUSIVE
+````
+
 ## Singularity
 * [[Singularity tutorial|Singularity-tutorial]]
 
