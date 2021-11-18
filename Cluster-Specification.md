@@ -10,7 +10,16 @@
 | scopion-2-* | 2028GP-TR   | E5-2683 v3 @ 2.00GHz | 256 GB | 2 | 28  | P100-16GB*2 |
 | scopion-3-* | 2029GP-TR   | Gold 6238 CPU @ 2.10GHz | 384 GB | 2 | 44  | None |
 
-| Slum Partition  | Second Header |
+## Network
+| NAME | TYPE  |       DEVICE |
+| ----- | ---- |  -------------  |
+|public  |   ethernet  |  eno2 |
+|cluster  |  ethernet   | eno1 |
+|ib0       | infiniband | ib0 |
+
+## Slurm
+
+| Slurm Partition  | Second Header |
 | ------------- | ------------- |
 | scopion0  | Content Cell  |
 | scopion1  | Content Cell  |
