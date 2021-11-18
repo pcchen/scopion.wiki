@@ -3,6 +3,7 @@
 Welcome to the Scopion cluster.
 
 ## Latest News
+* 2021/11/18: user ``test`` is added.
 * 2021/09/03: cmake-3.21.2 is installed under `/usr/local`.
 
 ## Getting started and important information
@@ -25,10 +26,12 @@ Welcome to the Scopion cluster.
 * gcc-8.3
 
 ## MPI
+
 |           | Ethernet (TCP) | InfiniBand |
 |-----------| -------------- | ---------- |
 | mpich(ofi)|     V          |      V     |
 | openmpi4(ofi,ucx) |     V          |      V     |
+
 
 ## SLURM
 The configuration file is located at ``/etc/slurm/slurm.conf``
@@ -67,6 +70,10 @@ PartitionName=gpu0 Nodes=scopion0[01-08] Default=YES State=UP Oversubscribe=EXCL
 PartitionName=gpu1 Nodes=scopion1[01-02,04] Default=YES State=UP Oversubscribe=EXCLUSIVE
 PartitionName=gpu2 Nodes=scopion2[01-06] Default=YES State=UP Oversubscribe=EXCLUSIVE
 PartitionName=gpu3 Nodes=scopion301 Default=YES State=UP Oversubscribe=EXCLUSIVE
+````
+
+````
+SelectType=select/cons_tres
 ````
 
 ## Singularity
