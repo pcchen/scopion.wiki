@@ -1,5 +1,7 @@
 # Cluster Specification
 
+Hyper-Threading is enabled.
+
 ## Nodes
 
 | Hostname    | Model       | CPU           | RAM           | N CPU | Thread/CPU | N GPU |
