@@ -12,6 +12,10 @@ Welcome to the Scopion cluster.
 ## Admin
 * [[Admin]]
 
+## OpenHPC
+* [[OpenHPC site | http://www.openhpc.community/]]
+* [[OpenHPC github repository | https://github.com/openhpc/ohpc]]
+
 ## Warewulf
 
 ## SLURM
