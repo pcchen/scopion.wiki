@@ -16,7 +16,19 @@ Welcome to the Scopion cluster.
 * [[OpenHPC site | http://www.openhpc.community/]]
 * [[OpenHPC github repository | https://github.com/openhpc/ohpc]]
 
-## Warewulf
+## NFC
+* /home
+* /opt
+* /apps
+
+## Software
+* gcc-8.3
+
+## MPI
+|           | Ethernet (TCP) | InfiniBand |
+|-----------| -------------- | ---------- |
+| mpich(ofi)|     V          |      V     |
+| openmpi4(ofi,ucx) |     V          |      V     |
 
 ## SLURM
 
