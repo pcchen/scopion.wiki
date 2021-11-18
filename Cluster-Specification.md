@@ -2,6 +2,13 @@
 
 ## Nodes
 
+| Hostname    | Model       | CPU           | RAM           | N CPU | Thread/CPU | N GPU |
+| ----------- | ----------- | ------------- | ------------- | ----- | ---------- | ----- |
+| scopion     | 7047GR-TPRF | E5-2670 v2 @ 2.50GHz | 256 GB | 2 | 20  | None | 
+| scopion-0-* | 7047GR-TPRF | E5-2670 v2 @ 2.50GHz | 256 GB | 2 | 20  | K20Xm-6GB*2 |
+| scopion-1-* | 1028GQ-TR   | E5-2650 v4 @ 2.20GHz | 128 GB | 2 | 24  | K80-12GB*4  |
+| scopion-2-* | 2028GP-TR   | E5-2683 v3 @ 2.00GHz | 256 GB | 2 | 28  | P100-16GB*2 |
+| scopion-3-* | 2029GP-TR   | Gold 6238 CPU @ 2.10GHz | 384 GB | 2 | 44  | None |
 
 | Slum Partition  | Second Header |
 | ------------- | ------------- |
