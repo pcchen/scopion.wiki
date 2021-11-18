@@ -31,8 +31,7 @@ Welcome to the Scopion cluster.
 | openmpi4(ofi,ucx) |     V          |      V     |
 
 ## SLURM
-
-/etc/slurm/slurm.conf
+The configuration file is located at ``/etc/slurm/slurm.conf``
 
 * "NodeName" reflects the compute nodes names with their respective capabilities defined. 
 * "Sockets" defines the number of sockets in a compute node. 
@@ -41,6 +40,22 @@ Welcome to the Scopion cluster.
 * "PartitionName" defines the Slurm partitions, or queues, that compute names are assigned to and which users can use to access the resources; the name of the partition will be visible to the user.
 * "Nodes" defines the compute nodes that belong to a given partition. 
 * "Default" defines which partition is the default partition, i.e. the partition that is used when a user doesn’t explicitly specify a partition.
+
+SLURM server hostname
+````
+ControlMachine=scopion
+````
+
+Server CPU and core parameters.
+````
+NodeName=scopion001 Sockets=2 Gres=gpu:3 CoresPerSocket=10 ThreadsPerCore=2 State=UNKNOWN
+NodeName=scopion0[02-08] Sockets=2 Gres=gpu:2 CoresPerSocket=10 ThreadsPerCore=2 State=UNKNOWN
+NodeName=scopion1[01-02,04] Sockets=2 Gres=gpu:4 CoresPerSocket=12 ThreadsPerCore=2 State=UNKNOWN
+NodeName=scopion1[03,05-09] Sockets=2 CoresPerSocket=12 ThreadsPerCore=2 State=UNKNOWN
+NodeName=scopion2[01-06] Sockets=2 Gres=gpu:2 CoresPerSocket=14 ThreadsPerCore=2 State=UNKNOWN
+NodeName=scopion301 Sockets=2 Gres=gpu:3 CoresPerSocket=22 ThreadsPerCore=2 State=UNKNOWN
+NodeName=scopion3[02-06] Sockets=2 CoresPerSocket=22 ThreadsPerCore=2 State=UNKNOWN
+````
 
 ## Singularity
 * [[Singularity tutorial|Singularity-tutorial]]
