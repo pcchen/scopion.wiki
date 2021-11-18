@@ -33,7 +33,8 @@ Welcome to the Scopion cluster.
 | openmpi4(ofi,ucx) |     V          |      V     |
 
 
-## SLURM
+## [[SLURM]]
+
 The configuration file is located at ``/etc/slurm/slurm.conf``
 
 * "NodeName" reflects the compute nodes names with their respective capabilities defined. 
