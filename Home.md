@@ -17,6 +17,16 @@ Welcome to the Scopion cluster.
 * [[OpenHPC site | http://www.openhpc.community/]]
 * [[OpenHPC github repository | https://github.com/openhpc/ohpc]]
 
+
+### module overview
+````
+------------------------------------------ /opt/ohpc/pub/moduledeps/gnu9 -------------------------------------------
+mpich (1)   openmpi4 (1)
+
+-------------------------------------------- /opt/ohpc/pub/modulefiles ---------------------------------------------
+gnu9 (1)   libfabric (1)   ohpc (1)   os (1)   pmix (1)   prun (1)   ucx (1)
+````
+
 ## NFC
 * /home
 * /opt
