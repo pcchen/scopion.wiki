@@ -35,16 +35,8 @@ gnu9 (1)   libfabric (1)   ohpc (1)   os (1)   pmix (1)   prun (1)   ucx (1)
 ## Software
 * gcc-8.3
 
-## MPI Stacks
+## [[MPI Stacks]]
 
-|           | Ethernet (TCP) | InfiniBand |
-|-----------| -------------- | ---------- |
-| mpich(ofi)|     V          |      V     |
-| openmpi4(ofi,ucx) |     V          |      V     |
-
-* openmpi4-gnu9-ohpc-4.0.5-4.1.ohpc.2.1.x86_64
-
-### MPI default development environment
 
 ## OpenHPC pre-packaged 3rd Party Libraries and Tools
 Following OpenHPC pre-packaged 3rd party libraries are installed
