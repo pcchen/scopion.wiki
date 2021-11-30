@@ -25,13 +25,23 @@ Welcome to the Scopion cluster.
 ## Software
 * gcc-8.3
 
-## MPI
+## MPI Stacks
 
 |           | Ethernet (TCP) | InfiniBand |
 |-----------| -------------- | ---------- |
 | mpich(ofi)|     V          |      V     |
 | openmpi4(ofi,ucx) |     V          |      V     |
 
+* openmpi4-gnu9-ohpc-4.0.5-4.1.ohpc.2.1.x86_64
+
+### MPI default development environment
+
+## OpenHPC pre-packaged 3rd Party Libraries and Tools
+Following OpenHPC pre-packaged 3rd party libraries are installed
+* 
+
+## Cuda
+* cuda-11.0 is installed.
 
 ## [[SLURM]]
 
