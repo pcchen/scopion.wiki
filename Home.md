@@ -18,6 +18,16 @@ Welcome to the Scopion cluster.
 * [[OpenHPC github repository | https://github.com/openhpc/ohpc]]
 
 
+## OpenHPC Development Components
+### development tools
+````
+yum -y install ohpc-autotools[sms]
+yum -y install EasyBuild-ohpc[sms]
+yum -y install hwloc-ohpc[sms]
+yum -y install spack-ohpc[sms]
+yum -y install valgrind-ohpc
+````
+
 ### module overview
 ````
 ------------------------------------------ /opt/ohpc/pub/moduledeps/gnu9 -------------------------------------------
