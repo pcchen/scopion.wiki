@@ -1,4 +1,6 @@
-* https://slurm.schedmd.com/documentation.html
+## Official [docs](https://slurm.schedmd.com/documentation.html)
+* [Sharing Consumable Resources](https://slurm.schedmd.com/cons_res_share.html)
+
 ## SLURM configuration note
 The configuration file is located at ``/etc/slurm/slurm.conf``
 
