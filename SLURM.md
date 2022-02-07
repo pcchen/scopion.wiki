@@ -1,3 +1,48 @@
+* https://slurm.schedmd.com/documentation.html
+## SLURM configuration note
+The configuration file is located at ``/etc/slurm/slurm.conf``
+
+* "NodeName" reflects the compute nodes names with their respective capabilities defined. 
+* "Sockets" defines the number of sockets in a compute node. 
+* "CoresPerSocket" defines the number of CPU cores per socket. 
+* "ThreadsPerCore" defines the number of threads that can be executed in parallel on a core. 
+* "PartitionName" defines the Slurm partitions, or queues, that compute names are assigned to and which users can use to access the resources; the name of the partition will be visible to the user.
+* "Nodes" defines the compute nodes that belong to a given partition. 
+* "Default" defines which partition is the default partition, i.e. the partition that is used when a user doesn’t explicitly specify a partition.
+
+SLURM server hostname
+````
+ControlMachine=scopion
+````
+
+Server CPU and core parameters.
+````
+NodeName=scopion001 Sockets=2 Gres=gpu:3 CoresPerSocket=10 ThreadsPerCore=2 State=UNKNOWN
+NodeName=scopion0[02-08] Sockets=2 Gres=gpu:2 CoresPerSocket=10 ThreadsPerCore=2 State=UNKNOWN
+NodeName=scopion1[01-02,04] Sockets=2 Gres=gpu:4 CoresPerSocket=12 ThreadsPerCore=2 State=UNKNOWN
+NodeName=scopion1[03,05-09] Sockets=2 CoresPerSocket=12 ThreadsPerCore=2 State=UNKNOWN
+NodeName=scopion2[01-06] Sockets=2 Gres=gpu:2 CoresPerSocket=14 ThreadsPerCore=2 State=UNKNOWN
+NodeName=scopion301 Sockets=2 Gres=gpu:3 CoresPerSocket=22 ThreadsPerCore=2 State=UNKNOWN
+NodeName=scopion3[02-06] Sockets=2 CoresPerSocket=22 ThreadsPerCore=2 State=UNKNOWN
+````
+
+Partition information
+````
+PartitionName=scopion0 Nodes=scopion0[01-08] Default=YES State=UP Oversubscribe=EXCLUSIVE
+PartitionName=scopion1 Nodes=scopion1[01-09] Default=YES State=UP Oversubscribe=EXCLUSIVE
+PartitionName=scopion2 Nodes=scopion2[01-06] Default=YES State=UP Oversubscribe=EXCLUSIVE
+PartitionName=scopion3 Nodes=scopion3[01-06] Default=YES State=UP Oversubscribe=EXCLUSIVE
+PartitionName=gpu0 Nodes=scopion0[01-08] Default=YES State=UP Oversubscribe=EXCLUSIVE
+PartitionName=gpu1 Nodes=scopion1[01-02,04] Default=YES State=UP Oversubscribe=EXCLUSIVE
+PartitionName=gpu2 Nodes=scopion2[01-06] Default=YES State=UP Oversubscribe=EXCLUSIVE
+PartitionName=gpu3 Nodes=scopion301 Default=YES State=UP Oversubscribe=EXCLUSIVE
+````
+
+````
+SelectType=select/cons_tres
+````
+
+
 ## slurm 20.11.7 
 
 ## sinfo - View information about Slurm nodes and partitions.
