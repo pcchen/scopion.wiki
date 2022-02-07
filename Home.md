@@ -19,7 +19,7 @@ Welcome to the Scopion cluster.
 
 
 ## OpenHPC Development Components
-### development tools
+### Development tools
 ````
 yum -y install ohpc-autotools[sms]
 yum -y install EasyBuild-ohpc[sms]
@@ -27,6 +27,16 @@ yum -y install hwloc-ohpc[sms]
 yum -y install spack-ohpc[sms]
 yum -y install valgrind-ohpc
 ````
+### Compilers
+````
+yum -y install gnu9-compilers-ohpc
+````
+
+### Performance Tools
+````
+yum -y install ohpc-gnu9-perf-tools
+````
+
 
 ### module overview
 ````
@@ -41,9 +51,6 @@ gnu9 (1)   libfabric (1)   ohpc (1)   os (1)   pmix (1)   prun (1)   ucx (1)
 * /home
 * /opt
 * /apps
-
-## Software
-* gcc-8.3
 
 ## [[MPI Stacks]]
 
