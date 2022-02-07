@@ -37,6 +37,15 @@ yum -y install gnu9-compilers-ohpc
 yum -y install ohpc-gnu9-perf-tools
 ````
 
+### Optional Development Tool Builds
+#### Enable Intel oneAPI and install OpenHPC compatibility packages
+````
+yum -y install intel-oneapi-toolkit-release-ohpc
+rpm --import https://yum.repos.intel.com/intel-gpg-keys/GPG-PUB-KEY-INTEL-SW-PRODUCTS.PUB 
+yum -y install intel-compilers-devel-ohpc
+yum -y install intel-mpi-devel-ohpc
+````
+
 
 ### module overview
 ````
