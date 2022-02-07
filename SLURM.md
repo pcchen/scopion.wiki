@@ -7,6 +7,13 @@
 * srun
 * attach
 
+## Admin guid
+Restart slrum
+````
+sudo systemctl restart slurmctld
+sudo systemctl restart slurmd.service
+````
+
 ## SLURM configuration note
 The configuration file is located at ``/etc/slurm/slurm.conf``
 
