@@ -18,4 +18,6 @@ where you should replace `YOUR_SHELL_NAME` by the name of your shell (such as `b
 
 ### Un-Installation
 
+[uninstall](https://docs.anaconda.com/anaconda/install/uninstall/)
+
 ### Virtual environments
