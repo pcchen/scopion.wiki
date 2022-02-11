@@ -2,6 +2,7 @@
 
 Welcome to the Scopion cluster.
 * OpenHPC adopts the use of [[modules]] (via [Lmod](https://github.com/TACC/Lmod)).
+* [[python]] environment.
 
 ## 3rd Party Libraries and Tools
 * [[PETSc]]
