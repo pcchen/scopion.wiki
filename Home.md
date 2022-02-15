@@ -1,6 +1,7 @@
 # Scopion Cluster
 
 Welcome to the Scopion cluster.
+* [[OS]]
 * OpenHPC adopts the use of [[modules]] (via [Lmod](https://github.com/TACC/Lmod)).
 * [[python]] environment.
 
